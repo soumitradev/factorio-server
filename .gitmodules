@@ -1,0 +1,13 @@
+[submodule "DPP"]
+	path = bot/src/DPP
+	url = https://github.com/brainboxdotcc/DPP
+
+[submodule "fdr-remake"]
+	path = bot/src/fdr-remake
+	url = https://github.com/soumitradev/fdr-remake
+[submodule "bot/src/DPP"]
+	path = bot/src/DPP
+	url = https://github.com/brainboxdotcc/DPP
+[submodule "bot/src/fdr-remake"]
+	path = bot/src/fdr-remake
+	url = https://github.com/soumitradev/fdr-remake

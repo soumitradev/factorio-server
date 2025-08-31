@@ -1,0 +1,21 @@
+version: '2'
+services:
+  factorio:
+    image: factoriotools/factorio:2.0.28
+    ports:
+     - "34197:34197/udp"
+     - "27015:27015/tcp"
+    volumes:
+     - ./factorio:/factorio
+    environment:
+     - CONSOLE_LOG_LOCATION=/factorio/factorio.out
+     - LOAD_LATEST_SAVE=true
+  bot:
+    depends_on:
+      factorio:
+        condition: service_started
+    build:
+      context: ./bot
+      dockerfile: ./Dockerfile
+    volumes:
+     - ./factorio/factorio.out:/bot/factorio.out

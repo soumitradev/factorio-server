@@ -1,0 +1,6 @@
+factorio/
+old_factorio/
+_autosave*.zip
+
+# Bot config file
+bot/bot/config.cfg

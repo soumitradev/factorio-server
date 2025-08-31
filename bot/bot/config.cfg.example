@@ -1,0 +1,8 @@
+ip=FACTORIO_IP
+port=27015
+pass=PASSWORD
+bot_token=BOT_TOKEN
+msg_channel=MSG_CHANNEL_ID
+allow_achievements=true
+console_log_path=/bot/factorio.out
+admin_role=ADMIN_ROLE_ID
